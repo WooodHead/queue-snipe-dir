@@ -1,0 +1,35 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "queue-snipe-dir",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2025-11-17",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": { "binding": "ASSETS" },
+  "observability": { "enabled": true },
+  "workers_dev": false,
+  "env": {
+    "dev": {
+      "name": "queue-snipe-dir-dev",
+      "routes": [{ "pattern": "queuesnipe-dev.windseed.app/*", "zone_name": "windseed.app" }],
+      "vars": {
+        "SITE_STAGE": "dev",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://dev.windseed.app",
+        "INDEXNOW_KEY": "7373b22818319642333986453993596b"
+      },
+      "d1_databases": [{ "binding": "DB", "database_name": "queue-snipe-dir-db-dev", "database_id": "48602268-a2ca-46de-be0e-43b7ddb41afb" }],
+      "services": [{ "binding": "WINDSEED_AUTH", "service": "windseed-app-dev" }]
+    },
+    "prod": {
+      "name": "queue-snipe-dir",
+      "routes": [{ "pattern": "queuesnipe.windseed.app/*", "zone_name": "windseed.app" }],
+      "triggers": { "crons": ["44 6 * * *"] },
+      "vars": {
+        "SITE_STAGE": "prod",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "7373b22818319642333986453993596b"
+      },
+      "d1_databases": [{ "binding": "DB", "database_name": "queue-snipe-dir-db", "database_id": "a96a39f3-331f-4555-baef-0ae63cdc9dfb" }],
+      "services": [{ "binding": "WINDSEED_AUTH", "service": "windseed-app" }]
+    }
+  }
+}

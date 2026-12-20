@@ -1,0 +1,632 @@
+{
+  "slug": "agency-multi-brand-social-budget-guide",
+  "title": "Multi-Brand Agency Social Budgeting from 3 to 20 Client Workspaces",
+  "summary": "Compare Cloud Campaign, Planable, Sendible, Metricool, and Pallyy when onboarding new client brands and external approvers.",
+  "updatedAt": "2026-12-20",
+  "readMinutes": 9,
+  "intro": "Social media agencies rarely blow their software budget on day one. What surprises finance leads is how differently schedulers scale once a retainer book grows from 3 active brands to 5, 10, 15, and 20 client workspaces. A tool priced per user looks modest when two founders run three accounts, yet balloons the moment account managers, copywriters, and paid-media assistants need login access. Conversely, a workspace-bundled plan with unlimited users can feel underutilized at three brands before turning into a decisive margin advantage at ten or fifteen brands. Every price figure in this guide reflects verified official vendor pricing pages checked on 2026-12-20. All USD estimates are strictly for internal software budgeting—they exclude local taxes, paid ad spend, SMS or social listening add-ons, extra AI credits, and self-hosting engineering labor. Written vendor quotes always govern final procurement.",
+  "sections": [
+    {
+      "heading": "Why Agency Software Spend Breaks Across Growth Stages",
+      "paragraphs": [
+        "An agency managing client retainers does not buy a social scheduler the way a solo creator does. Solo creators optimize for one brand, one login, and the lowest entry bill. Agencies manage three simultaneous growth variables: number of distinct client brands requiring isolated approval workspaces, total connected social channels across those brands, and total human collaborators touching drafts, calendars, comments, and reports. When a vendor prices on the variable that grows fastest in your business model, margins erode quietly with every signed statement of work.",
+        "Separating internal staff seats from external client approvers is equally urgent. Many client retainers include a marketing director, a founder, and a legal reviewer who need to approve weekly Reels or LinkedIn posts before publishing. On strict per-seat suites, adding those reviewers as full users multiplies recurring spend immediately. On unlimited-user workspace platforms—such as Cloud Campaign, Planable, Sendible, Loomly Beyond, Social Champ Agency, SocialPilot Agency Plus, and Buffer Team—client stakeholders review inside isolated brand calendars at zero incremental seat cost."
+      ],
+      "bullets": [
+        "Isolating brand assets and calendars prevents publishing a drafted campaign to the wrong client account.",
+        "Channel averages creep upward over time: a client starting with Instagram and LinkedIn frequently adds TikTok and YouTube Shorts within two quarters.",
+        "Retainer pauses and seasonal campaigns penalize annual seat commitments faster than flexible workspace or channel billing.",
+        "Software spend should be modeled as a percentage of monthly retainer revenue alongside editing labor and account management time."
+      ]
+    },
+    {
+      "heading": "Understanding the Four Verified Billing Units in 2026",
+      "paragraphs": [
+        "Every platform in QueueSnipe's verified 2026-12-20 catalog bills according to one primary unit, occasionally paired with a secondary cap on posts, workspaces, or profiles. Knowing which meter drives your invoice lets finance teams distinguish between exact linear formulas and step-function bundles where costs stay flat until a ceiling breaks.",
+        "Per-channel tools charge strictly for each connected social profile. Buffer Team charges $10 per channel per month on annual billing ($12 monthly) with unlimited users, making its math completely predictable whenever a client adds or removes a profile. Publer Professional starts at $4 per channel per month annually ($5 monthly) and makes every 10th social account free, though agencies should confirm exact team-member access rules in a live quote. Zoho Social Standard ($10/month annual, 1 brand, 14 channels, 1 user) and Hypefury Flexible ($5/channel/month annual, $6 monthly) fit lean single-brand or creator-heavy setups better than broad multi-client agency matrices.",
+        "Per-brand and workspace-bundle tools group profiles under dedicated client containers. Cloud Campaign Team costs $199/month for 5 brand workspaces with unlimited users and accounts, adding $29 for each extra brand (Starter lists +$49/brand/month). Planable charges per workspace with unlimited users—$33/workspace/month on Basic (4 pages, 60 posts) and $49/workspace/month on Pro (10 pages, 150 posts)—making post volume and page count the true scaling limits. Pallyy Team bundles 10 social sets and 3 users at $99/month (+$10 per extra set and +$10 per extra user), stepping cleanly into Pallyy Scale at $199/month for 30 sets and 10 users. Sendible includes unlimited users across Core ($35/month, 1 workspace, 6 profiles), Plus ($99/month, 3 workspaces, 18 profiles), and Premium ($199/month, 7 workspaces). SocialPilot Agency Plus ($200/month, 50 accounts, unlimited users, +$4 per extra account) and Loomly Beyond ($249/month annual, 60 accounts, unlimited users) reward agencies that concentrate high account volume inside one flat tier.",
+        "Per-seat enterprise suites monetize each team login. Sprout Social lists Standard at $199/seat/month (5 profiles), Professional at $299/seat/month (unlimited profiles), and Advanced at $399/seat/month. Hootsuite lists Essentials at $69/month (1 user, 5 accounts), Standard at $99/user/mo (10 accounts), Professional at $199/user/mo (unlimited accounts), and Advanced at $399/user/mo. Agorapulse bills Standard at $79/user/month annual (saving $240/year per user) and Professional at $119/user/month annual. NapoleonCat Standard lists $79/month annual ($89 monthly, 2 users), and Statusbrew lists Lite at $69/month (1 user, 5 profiles) and Standard at $129/month (3 users, 10 profiles). Hybrid per-base-plus-overage pricing shows up in CoSchedule Agency ($49/month annual for 2 seats and 5 profiles, +$29 per extra seat, +$5 per extra profile). Budget-focused SMB tools such as Metricool (Starter from $20/month annual up to 10 brands; Advanced from $53/month), Social Champ (Standard $23.20, Pro $47.20, Agency $119.20/month annual), Vista Social (Pro $80/month or $950/year, 15 profiles, 2 users; Advanced $160/month or $1,910/year, 30 profiles, 3 users), SocialBee (Accelerate $40.83/month or $490/year, 10 profiles; Pro $82.50/month or $990/year, 25 profiles, 3 users, 5 workspaces), ContentStudio Advanced (promo $42/month annual, regular $69/month, 10 accounts, 2 workspaces, 2 users), Later (Starter $18.75/month annual for 1 set / 8 profiles; Growth $37.50/month annual for 2 sets / 16 profiles), and Planoly (Starter $24/month annual, Growth $38/month annual) often sit below agency suites at launch but require close verification of user counts and brand caps before scaling."
+      ]
+    },
+    {
+      "heading": "Stage-by-Stage Budget Playbook: 3 to 20 Client Workspaces",
+      "paragraphs": [
+        "Modeling a standardized portfolio makes cross-vendor comparisons honest. Below and in our scenario tables, assume each client brand connects 4 active channels—for example Instagram, Facebook, LinkedIn, and TikTok—and that 4 internal agency staff collaborate every week. We deliberately separate exact linear formulas from published bundle tiers and starting-rate notes so no higher-tier enterprise pricing is ever fabricated.",
+        "At 3 brands (12 channels, 4 users), lean agencies often overbuy capacity. Sendible Plus ($99/month for 3 workspaces, 18 profiles, unlimited users) fits the exact footprint with 6 spare profiles. Planable Basic costs $99/month across 3 workspaces if every brand stays within 4 pages and 60 posts per month. Pallyy Team reaches $109/month ($99 base plus $10 for the fourth user) while leaving 7 unused sets ready for rapid sales. Buffer Team costs $120/month on annual billing ($144 monthly) with unlimited staff. Metricool Starter starts from $20/month annually (up to 10 brands), and Social Champ Pro lists $47.20/month annually (12 channels, 5 users, 3 workspaces)—both merit pilot testing if basic reporting and approvals meet client expectations.",
+        "At 5 brands (20 channels, 4 users), workspace bundles pull clearly ahead of linear per-channel tools. Cloud Campaign Team holds steady at $199/month with unlimited accounts and users, essentially matching Buffer Team's $200/month annual bill while unlocking brand workspaces and white-label workflows. Pallyy Team remains $109/month, CoSchedule Agency hits $182/month ($49 base + $58 for two extra seats + $75 for fifteen extra profiles), Planable Basic rises to $165/month (Pro $245/month), and SocialPilot Agency Plus stays flat at $200/month with 30 spare profiles. By contrast, a 4-seat Agorapulse Standard floor begins at $316/month annual before verifying profile allowances, and 4 seats on Sprout Social Standard already sit at $796/month while noting only 5 profiles.",
+        "At 10 brands (40 channels, 4 users), flat-bundle utilization flips dramatically in the agency's favor. Pallyy Team hits peak efficiency at $109/month—just $10.90 per client brand. SocialPilot Agency Plus reaches $200/month ($20.00 per brand) with 10 channels of runway left. Loomly Beyond ($249/month annual for 60 accounts and unlimited users) works out to $24.90 per brand. Cloud Campaign Team climbs predictably to $344/month ($199 plus five extra brands at $29). CoSchedule Agency reaches $282/month, Planable Basic hits $330/month (Pro $490/month), and Buffer Team reaches $400/month annually ($480 monthly). Sendible's published Premium tier caps at 7 workspaces and Social Champ Agency caps at 30 channels, so both require written vendor quotes at 10 brands.",
+        "At 15 to 20 brands (60 to 80 channels, 4 users), unit-cost discipline separates profitable retainers from bloated software stacks. At 15 brands, Pallyy Team ($159/month) and SocialPilot Agency Plus ($240/month, adding 10 extra accounts at $4) remain dramatically below Buffer Team ($600/month annual) or Planable Pro ($735/month). Loomly Beyond caps neatly at 60 accounts for $249/month annual ($16.60 per brand), then requires a custom quote at 20 brands. At 20 brands (80 channels, 4 users), Pallyy Scale ($199/month flat for 30 sets and 10 users) undercuts Pallyy Team ($209/month) while granting room for 10 more brands and 6 additional staff members. SocialPilot Agency Plus hits $320/month ($16.00 per brand), CoSchedule Agency lands at $482/month, Cloud Campaign Team reaches $634/month ($31.70 per brand), Planable Basic reaches $660/month, and Buffer Team climbs to $800/month annually ($960 monthly)."
+      ]
+    },
+    {
+      "heading": "When Higher-Priced Suites Earn Their Retainer Share",
+      "paragraphs": [
+        "Picking the cheapest scheduling dollar figure is not always the smartest commercial decision. Agencies selling high-ticket B2B or regulated consumer retainers routinely pair publishing with unified social inboxes, customer-care SLAs, competitor benchmarking, and executive board reports. If an account team saves six hours a week by managing DMs, mentions, and sentiment tracking inside Agorapulse, Statusbrew, Hootsuite, or Sprout Social instead of switching across native mobile apps, the extra software cost pays for itself quickly.",
+        "The smarter budget architecture for many 10-to-20-brand agencies is a two-tier portfolio rather than forcing every small client onto an enterprise seat suite. Core content-publishing retainers run on cost-efficient workspace tools like Pallyy, SocialPilot, Cloud Campaign, or Planable. Only clients paying specifically for daily community management, crisis response, or deep listening reports justify dedicated seats on Agorapulse, Hootsuite, Sprout Social, NapoleonCat, or Statusbrew—and those pass-through software requirements should be itemized in the client's retainer agreement."
+      ],
+      "bullets": [
+        "Compare billable hours saved per week against the monthly software gap before dismissing inbox-heavy suites.",
+        "Never put external client approvers onto full paid seats reserved for internal strategists.",
+        "Itemize premium social listening, SMS workflows, or enterprise reporting seats as client-specific pass-through costs.",
+        "Re-evaluate your tier mix quarterly whenever average channel counts per brand shift upward."
+      ]
+    },
+    {
+      "heading": "Hidden Variables: Channel Creep, Post Caps, and Churn",
+      "paragraphs": [
+        "Even disciplined spreadsheets break when agencies ignore non-headline billing triggers. First comes channel creep: onboarding a client at 3 channels (Instagram, Facebook, LinkedIn) and watching that same retainer grow to 6 channels (adding TikTok, YouTube Shorts, and Google Business Profile) doubles every per-channel bill overnight without raising the agency's retainer fee. Cloud Campaign Team avoids channel creep completely because accounts inside each brand workspace are unlimited.",
+        "Second comes post-volume ceilings. Planable Basic includes 60 posts per workspace per month across 4 pages. A high-frequency brand publishing daily Reels, Stories, carousels, and X threads quickly pushes past 60 monthly posts, forcing an upgrade from $33/workspace to Pro at $49/workspace (or custom volume beyond 150 posts). Similarly, Publer's starting $4/channel/month formula leaves every 10th account free, which rewards adding profiles in blocks of ten—but check whether extra team seats or brand approvals carry separate fees in your chosen tier.",
+        "Third comes client churn and seasonal pauses. Annual contracts reduce monthly rates on platforms like Buffer ($10 vs $12/channel/month), Agorapulse (saves $240/year per user), Vista Social ($950/year vs $960 at $80 monthly on Pro), and ContentStudio (promo $42/month annual vs $69 regular monthly). However, if 30% of your client roster rotates annually, locking unused brand capacity into non-refundable 12-month commitments wipes out the nominal discount. Month-to-month workspace tiers or flat bundles sized with 20% growth headroom often deliver lower realized annual spend than over-committed annual seat purchases."
+      ]
+    },
+    {
+      "heading": "Open-Source Self-Hosting vs Managed Agency SaaS",
+      "paragraphs": [
+        "Open-source schedulers attract budget-conscious agencies looking at $0 software license fees. Verified open-source options in our catalog include Postiz (also offering Cloud from $29/month+), Mixpost Lite (Cloud from $29/month+), and SocioBoard on GitHub. Licensing at $0 removes per-brand and per-seat math completely on paper.",
+        "Real total cost of ownership tells a different story unless your agency already employs a DevOps engineer. Self-hosting requires server provisioning, database backups, TLS certificates, queue workers, API app review maintenance with Meta, TikTok, and LinkedIn, token-refresh monitoring, and upgrade testing whenever a social network deprecates an endpoint. API keys, object storage for Reels videos, and on-call debugging hours are billed separately from the $0 license. If one broken Instagram Reel costs a $3,000/month retainer client, saving $200/month on managed SaaS is poor risk management. Self-hosting makes the strongest commercial sense when an agency already builds client web apps in-house or needs strict internal data residency."
+      ]
+    },
+    {
+      "heading": "Budgeting Governance and Quote Verification Rules",
+      "paragraphs": [
+        "Treat every table in this guide as a planning baseline, never as a binding invoice. Public pricing pages change promotional rates, bundle definitions, and workspace caps frequently—ContentStudio's verified $42/month annual rate is explicitly marked as promotional compared with its $69/month regular rate, and several suites publish starting floors ('from $20/mo' or 'from $53/mo') whose exact brand and user ceilings depend on configuration.",
+        "Before approving annual spend or updating agency retainer templates, obtain written vendor quotes confirming total connected accounts, isolated client workspaces, internal staff seats, external approval links, monthly post caps, analytics retention windows, tax handling, and optional add-ons (SMS approvals, social listening, extra AI credits, and dedicated IP or SSO). Always keep paid ad spend and self-hosting labor in separate budget lines so leadership measures true publishing software efficiency cleanly."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1: Verified Agency & Multi-Brand Pricing Matrix (Checked 2026-12-20)",
+      "headers": [
+        "Platform",
+        "Primary Unit",
+        "Verified Plan & Rate (USD)",
+        "Included Caps / Users",
+        "Budgeting Note"
+      ],
+      "rows": [
+        [
+          "Cloud Campaign",
+          "Per brand / bundle",
+          "Team $199/mo; Starter +$49/brand/mo",
+          "Team: 5 brands, unlim. users & accts",
+          "+$29/extra brand on Team (exact formula)"
+        ],
+        [
+          "Planable",
+          "Per workspace",
+          "Basic $33/ws/mo; Pro $49/ws/mo",
+          "Basic: 4 pages, 60 posts; Pro: 10 pages, 150 posts; unlim. users",
+          "First 50 posts free; check volume over 150 posts"
+        ],
+        [
+          "Pallyy",
+          "Set bundle + overage",
+          "Team $99/mo; Scale $199/mo",
+          "Team: 10 sets, 3 users; Scale: 30 sets, 10 users",
+          "+$10/extra set & +$10/extra user on Team"
+        ],
+        [
+          "Sendible",
+          "Workspace bundle",
+          "Core $35; Plus $99; Premium $199/mo",
+          "Core: 1 ws/6p; Plus: 3 ws/18p; Premium: 7 ws; unlim. users",
+          "Quote needed above 7 workspaces / unlisted profile caps"
+        ],
+        [
+          "SocialPilot",
+          "Account bundle",
+          "Business $40/mo; Agency Plus $200/mo",
+          "Bus: 10 accts/2 users; Ag+: 50 accts/unlim. users",
+          "+$4/extra account on Agency Plus"
+        ],
+        [
+          "Loomly",
+          "Account bundle",
+          "Starter $49/mo; Beyond $249/mo (annual)",
+          "Starter: 12 accts/3 users; Beyond: 60 accts/unlim. users",
+          "$588/yr Starter; $2,988/yr Beyond"
+        ],
+        [
+          "Buffer",
+          "Per channel",
+          "Essentials $5/ch; Team $10/ch (annual)",
+          "Team: unlimited users ($12/ch monthly)",
+          "Free forever: 3 channels, 10 queued posts each"
+        ],
+        [
+          "Publer",
+          "Per channel",
+          "Pro starts $4/ch/mo annual ($5 monthly)",
+          "Free: 3 accts (excl. X); every 10th acct free",
+          "Starting-rate formula; confirm seat pricing"
+        ],
+        [
+          "CoSchedule",
+          "Hybrid base + overage",
+          "Agency $49/mo annual",
+          "2 seats, 5 profiles included",
+          "+$29/extra seat & +$5/extra profile"
+        ],
+        [
+          "Metricool",
+          "Brand bundle",
+          "Free 1 brand; Starter from $20/mo annual",
+          "Starter: up to 10 brands; Advanced from $53/mo",
+          "Starting floor; confirm seats & client approvals"
+        ],
+        [
+          "Social Champ",
+          "Tiered bundle (annual)",
+          "Std $23.20; Pro $47.20; Agency $119.20/mo",
+          "Std: 6ch/2u; Pro: 12ch/5u/3ws; Ag: 30ch/unlim. u",
+          "Quote needed above 30 channels"
+        ],
+        [
+          "Vista Social",
+          "Tiered bundle",
+          "Pro $80/mo ($950/yr); Adv $160/mo ($1,910/yr)",
+          "Pro: 15 prof/2u; Adv: 30 prof/3u",
+          "Check extra user / profile add-on fees"
+        ],
+        [
+          "SocialBee",
+          "Tiered bundle",
+          "Boot $29; Accel $40.83; Pro $82.50/mo",
+          "Accel: 10 prof ($490/yr); Pro: 25 prof/3u/5ws ($990/yr)",
+          "Annual options $290 / $490 / $990 per year"
+        ],
+        [
+          "ContentStudio",
+          "Tiered bundle",
+          "Advanced promo $42/mo annual ($504/yr)",
+          "10 accounts, 2 workspaces, 2 users",
+          "Regular $69/mo listed; verify promo duration"
+        ],
+        [
+          "Agorapulse",
+          "Per seat",
+          "Std $79/user/mo; Pro $119/user/mo (annual)",
+          "Annual Std saves $240/yr per user",
+          "Confirm included profile cap on written quote"
+        ],
+        [
+          "Sprout Social",
+          "Per seat",
+          "Std $199; Pro $299; Adv $399/seat/mo",
+          "Std: 5 profiles; Pro: unlimited profiles",
+          "Verify multi-brand workspace & annual terms"
+        ],
+        [
+          "Hootsuite",
+          "Per seat / tier",
+          "Ess $69/mo; Std $99; Pro $199; Adv $399/u/mo",
+          "Ess: 1u/5 accts; Std: 10 accts; Pro: unlim.",
+          "Confirm profile limits above Standard"
+        ],
+        [
+          "Postiz / Mixpost Lite",
+          "Open source / Cloud",
+          "$0 self-hosted license; Cloud $29/mo+",
+          "Hosting, DB, backups, API keys billed separately",
+          "SocioBoard also $0 open source on GitHub"
+        ]
+      ]
+    },
+    {
+      "title": "Table 2: Monthly Software Estimates — 3 to 20 Brands (4 Channels/Brand, 4 Internal Users)",
+      "headers": [
+        "Platform (Basis)",
+        "3 Brands (12 ch)",
+        "5 Brands (20 ch)",
+        "10 Brands (40 ch)",
+        "15 Brands (60 ch)",
+        "20 Brands (80 ch)",
+        "Formula / Quote Rule"
+      ],
+      "rows": [
+        [
+          "Pallyy Team / Scale",
+          "$109",
+          "$109",
+          "$109",
+          "$159",
+          "$199 (Scale)",
+          "Exact: Team $99+$10 user; Scale $199 beats Team $209 at 20B"
+        ],
+        [
+          "SocialPilot Agency Plus",
+          "$200",
+          "$200",
+          "$200",
+          "$240",
+          "$320",
+          "Exact: $200 incl. 50 accts, +$4/extra acct"
+        ],
+        [
+          "Publer Pro (annual est.)",
+          "From $44",
+          "From $72",
+          "From $144",
+          "From $216",
+          "From $288",
+          "Starting rate $4/ch, 10th free; verify seat fee"
+        ],
+        [
+          "Metricool (annual floor)",
+          "From $20",
+          "From $20",
+          "From $20",
+          "From $53+",
+          "From $53+",
+          "Bundle floor; verify 4-user & brand cap on quote"
+        ],
+        [
+          "CoSchedule Agency (annual)",
+          "$142",
+          "$182",
+          "$282",
+          "$382",
+          "$482",
+          "Exact: $49 base + 2×$29 seats + extra prof ×$5"
+        ],
+        [
+          "Cloud Campaign Team",
+          "$199",
+          "$199",
+          "$344",
+          "$489",
+          "$634",
+          "Exact: $199 incl. 5 brands, +$29/extra brand"
+        ],
+        [
+          "Planable Basic (≤60 posts)",
+          "$99",
+          "$165",
+          "$330",
+          "$495",
+          "$660",
+          "Exact: $33/ws/mo (4 pages max, unlim. users)"
+        ],
+        [
+          "Planable Pro (≤150 posts)",
+          "$147",
+          "$245",
+          "$490",
+          "$735",
+          "$980",
+          "Exact: $49/ws/mo (10 pages max, unlim. users)"
+        ],
+        [
+          "Buffer Team (annual)",
+          "$120",
+          "$200",
+          "$400",
+          "$600",
+          "$800",
+          "Exact: $10/ch/mo annual ($12 monthly); unlim. users"
+        ],
+        [
+          "Loomly Beyond (annual)",
+          "$249",
+          "$249",
+          "$249",
+          "$249",
+          "Quote req.",
+          "Flat 60 accts/unlim. users; >60 accts needs quote"
+        ],
+        [
+          "Sendible (unlim. users)",
+          "$99 (Plus)",
+          "$199 (Prem.)",
+          "Quote req.",
+          "Quote req.",
+          "Quote req.",
+          "Premium lists 7 ws; >7 ws needs written quote"
+        ],
+        [
+          "Social Champ (annual)",
+          "$47.20 (Pro)",
+          "$119.20 (Ag.)",
+          "Quote req.",
+          "Quote req.",
+          "Quote req.",
+          "Agency lists 30 ch; >30 ch needs quote"
+        ],
+        [
+          "Agorapulse Std (annual)",
+          "$316+ base",
+          "$316+ base",
+          "$316+ base",
+          "$316+ base",
+          "$316+ base",
+          "4×$79/user base; confirm profile caps on quote"
+        ],
+        [
+          "Sprout Social Std",
+          "$796+ base",
+          "$796+ base",
+          "$796+ base",
+          "$796+ base",
+          "$796+ base",
+          "4×$199/seat base (5 prof noted); Pro $1,196/mo"
+        ],
+        [
+          "Self-Hosted Open Source",
+          "$0 license",
+          "$0 license",
+          "$0 license",
+          "$0 license",
+          "$0 license",
+          "Hosting, storage, API keys & eng. labor extra"
+        ]
+      ]
+    },
+    {
+      "title": "Table 3: Effective Cost per Client Brand & Illustrative Annual Run Rate (4 ch/brand, 4 users)",
+      "headers": [
+        "Platform",
+        "5B / Brand / Mo",
+        "10B / Brand / Mo",
+        "15B / Brand / Mo",
+        "20B / Brand / Mo",
+        "Annual Spend at 10B",
+        "Annual Spend at 20B"
+      ],
+      "rows": [
+        [
+          "Pallyy Team → Scale (20B)",
+          "$21.80",
+          "$10.90",
+          "$10.60",
+          "$9.95",
+          "$1,308",
+          "$2,388"
+        ],
+        [
+          "Publer Pro (annual est.)",
+          "$14.40",
+          "$14.40",
+          "$14.40",
+          "$14.40",
+          "$1,728",
+          "$3,456"
+        ],
+        [
+          "SocialPilot Agency Plus",
+          "$40.00",
+          "$20.00",
+          "$16.00",
+          "$16.00",
+          "$2,400",
+          "$3,840"
+        ],
+        [
+          "Loomly Beyond (annual)",
+          "$49.80",
+          "$24.90",
+          "$16.60",
+          "Quote req.",
+          "$2,988",
+          "Quote req."
+        ],
+        [
+          "CoSchedule Agency (annual)",
+          "$36.40",
+          "$28.20",
+          "$25.47",
+          "$24.10",
+          "$3,384",
+          "$5,784"
+        ],
+        [
+          "Cloud Campaign Team",
+          "$39.80",
+          "$34.40",
+          "$32.60",
+          "$31.70",
+          "$4,128",
+          "$7,608"
+        ],
+        [
+          "Planable Basic (≤60 posts)",
+          "$33.00",
+          "$33.00",
+          "$33.00",
+          "$33.00",
+          "$3,960",
+          "$7,920"
+        ],
+        [
+          "Buffer Team (annual)",
+          "$40.00",
+          "$40.00",
+          "$40.00",
+          "$40.00",
+          "$4,800",
+          "$9,600"
+        ],
+        [
+          "Planable Pro (≤150 posts)",
+          "$49.00",
+          "$49.00",
+          "$49.00",
+          "$49.00",
+          "$5,880",
+          "$11,760"
+        ]
+      ]
+    },
+    {
+      "title": "Table 4: Agency Margin Risks & Billing Checks Before Onboarding Clients",
+      "headers": [
+        "Margin Risk / Friction",
+        "Billing Unit Most Exposed",
+        "More Resilient Alternative",
+        "Question to Confirm in Vendor Quote"
+      ],
+      "rows": [
+        [
+          "External client approvers requesting login",
+          "Per-seat suites",
+          "Unlimited-user workspace tools (Cloud Campaign, Planable, Sendible, Loomly Beyond)",
+          "Are guest approvers free, view-only, or counted as paid seats?"
+        ],
+        [
+          "Channel creep (4 → 6 profiles per brand)",
+          "Per-channel billing (Buffer, Publer)",
+          "Unlimited accounts per brand (Cloud Campaign) or large account bundles",
+          "What happens mid-cycle when a client adds TikTok or YouTube Shorts?"
+        ],
+        [
+          "High post cadence (>60 posts/mo)",
+          "Post-capped workspace tiers (Planable Basic)",
+          "Uncapped queues or Pro tier ($49/ws, 150 posts)",
+          "Do Stories, Reels, carousels, and cross-posts each count as separate posts?"
+        ],
+        [
+          "Seasonal / paused client retainers",
+          "Annual prepaid seat commitments",
+          "Monthly brand add-ons (+$29/brand) or flat workspace headroom",
+          "Can inactive workspaces be archived without forfeiting annual credits?"
+        ],
+        [
+          "Separate client reporting & white-label links",
+          "Entry SMB tiers",
+          "Dedicated agency tiers (Cloud Campaign, Sendible, SocialPilot)",
+          "Are white-label domains, automated PDFs, and inbox tools included or add-ons?"
+        ],
+        [
+          "Unbudgeted add-ons (taxes, AI, SMS, listening)",
+          "All SaaS tiers",
+          "Separate budget line outside core scheduling",
+          "What is the total tax-inclusive quote excluding paid ad spend and AI packs?"
+        ]
+      ]
+    }
+  ],
+  "caseStudy": {
+    "title": "Case Study: 12-Month Software Ramp from 3 to 18 Client Brands",
+    "summary": "Consider a boutique agency starting Q1 with 3 local and B2B retainers (12 total channels, 3 internal staff) and scaling evenly every quarter: Q2 at 6 brands (24 channels, 4 staff), Q3 at 12 brands (48 channels, 5 staff), and Q4 at 18 brands (72 channels, 5 staff). Assume average volume fits standard publishing limits and ignore temporary parallel pilot overlap, taxes, and add-ons. The steps below compare illustrative 12-month run-rate totals using verified 2026-12-20 pricing.",
+    "steps": [
+      "Quarter 1 (3 brands, 12 ch, 3 users): Pallyy Team = $99/mo ($297/qtr). Planable Basic = $99/mo ($297/qtr). Buffer Team annual = $120/mo ($360/qtr). Cloud Campaign Team = $199/mo ($597/qtr). SocialPilot Agency Plus = $200/mo ($600/qtr).",
+      "Quarter 2 (6 brands, 24 ch, 4 users): Pallyy Team = $99 base + $10 extra user = $109/mo ($327/qtr). Planable Basic = 6 × $33 = $198/mo ($594/qtr). SocialPilot Agency Plus stays $200/mo ($600/qtr). Cloud Campaign Team = $199 + $29 = $228/mo ($684/qtr). Buffer Team = 24 × $10 = $240/mo ($720/qtr).",
+      "Quarter 3 (12 brands, 48 ch, 5 users): Pallyy Team = $99 + 2 extra sets ($20) + 2 extra users ($20) = $139/mo ($417/qtr). SocialPilot Agency Plus remains $200/mo ($600/qtr). Planable Basic = 12 × $33 = $396/mo ($1,188/qtr). Cloud Campaign Team = $199 + 7 × $29 = $402/mo ($1,206/qtr). Buffer Team = 48 × $10 = $480/mo ($1,440/qtr).",
+      "Quarter 4 (18 brands, 72 ch, 5 users): Pallyy Team ($99 + 8×$10 + 2×$10 = $199) ties Pallyy Scale ($199/mo, 30 sets, 10 users), so upgrading to Scale adds 12 brand sets and 5 seats free ($597/qtr). SocialPilot Agency Plus = $200 + 22×$4 = $288/mo ($864/qtr). Cloud Campaign Team = $199 + 13×$29 = $576/mo ($1,728/qtr). Planable Basic = 18×$33 = $594/mo ($1,782/qtr). Buffer Team = 72×$10 = $720/mo ($2,160/qtr).",
+      "12-Month Run-Rate Comparison (software only): Pallyy Team→Scale totals $1,638/yr; SocialPilot Agency Plus totals $2,664/yr; Planable Basic totals $3,861/yr; Cloud Campaign Team totals $4,215/yr; Buffer Team annual totals $4,680/yr.",
+      "Commercial takeaway: Pallyy saves $3,042/yr versus Buffer Team and $2,577/yr versus Cloud Campaign Team on pure scheduling math. However, if clients mandate Cloud Campaign's unlimited accounts and white-label workflows—or Planable's visual approval threads—charging a $25–$40/month client tooling fee turns that spread into net positive margin."
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Which scheduler is cheapest for a 10-brand agency with 4 internal staff in 2026?",
+      "a": "Among published agency-ready formulas with 4 channels per brand (40 channels total), Metricool Starter lists from $20/month annual (up to 10 brands, verify team seat eligibility) and Publer Professional starts near $144/month annual (36 billable accounts after every 10th free, confirm seat terms). Pallyy Team is exactly $109/month ($99 base plus $10 for the fourth user) with 10 sets included, followed by SocialPilot Agency Plus at $200/month."
+    },
+    {
+      "q": "When does Pallyy Scale ($199/mo) beat Pallyy Team ($99/mo plus overages)?",
+      "a": "With 4 internal users ($10/month extra user fee), Pallyy Team hits $199/month at 19 sets ($99 + 9×$10 + $10) and $209/month at 20 sets, making Scale ($199/month for 30 sets and 10 users) strictly cheaper at 20 brands and tied with extra capacity at 19 brands. With 5 internal users, Team already ties Scale at 18 brands ($199/month)."
+    },
+    {
+      "q": "Why do per-seat tools like Sprout Social or Agorapulse cost more for growing agencies?",
+      "a": "Per-seat pricing multiplies the base plan fee by every internal login. For 4 staff members, Agorapulse Standard starts at $316/month annual ($79×4) and Sprout Social Standard starts at $796/month ($199×4, noting 5 profiles). Those suites bundle heavier inbox, CRM, and listening capabilities, so they make sense only when retainers pay specifically for customer care rather than batch publishing."
+    },
+    {
+      "q": "Do external client reviewers count as paid seats?",
+      "a": "It depends entirely on the vendor's role model. Unlimited-user plans such as Cloud Campaign Team, Planable Basic/Pro, Sendible, Loomly Beyond, SocialPilot Agency Plus, Social Champ Agency, and Buffer Team avoid surprise seat fees. On per-seat tools, ask in writing whether shareable calendar approval links bypass paid seat counts."
+    },
+    {
+      "q": "How should agencies budget for channels that grow from 4 to 6 per client?",
+      "a": "Run a sensitivity test before pricing retainers. On Buffer Team ($10/channel/month annual), growing 10 brands from 40 to 60 channels raises monthly cost from $400 to $600 (+$200/month). On Cloud Campaign Team, accounts per brand are unlimited, keeping the 10-brand bill fixed at $344/month. On SocialPilot Agency Plus, 60 accounts costs $240/month (+$40 over the 50-account cap)."
+    },
+    {
+      "q": "Is self-hosting Postiz, Mixpost Lite, or SocioBoard actually free?",
+      "a": "The software license is $0, not total cost of ownership. Agencies still pay separately for cloud hosting, databases, media storage, SSL, backups, developer maintenance, and official API compliance reviews. Self-hosting typically pays off only if you already maintain production servers internally and enforce strict data-control policies."
+    },
+    {
+      "q": "Are these USD totals final vendor quotes?",
+      "a": "No. Every number uses verified official pricing pages checked on 2026-12-20 solely for internal software budgeting. Estimates exclude sales tax/VAT, paid social ad spend, SMS or social listening add-ons, extra AI credits, and hosting labor. Always request a written vendor quote reflecting your exact brand count, channel mix, user seats, and contract length before purchasing."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cloud Campaign Official Pricing",
+      "url": "https://www.cloudcampaign.com/pricing"
+    },
+    {
+      "label": "Planable Official Pricing",
+      "url": "https://planable.io/pricing/"
+    },
+    {
+      "label": "Sendible Official Pricing",
+      "url": "https://www.sendible.com/pricing"
+    },
+    {
+      "label": "Metricool Official Pricing",
+      "url": "https://metricool.com/pricing/"
+    },
+    {
+      "label": "Pallyy Official Pricing",
+      "url": "https://pallyy.com/pricing"
+    },
+    {
+      "label": "SocialPilot Official Plans",
+      "url": "https://www.socialpilot.co/plans"
+    },
+    {
+      "label": "Loomly Official Pricing",
+      "url": "https://www.loomly.com/pricing"
+    },
+    {
+      "label": "Buffer Official Pricing",
+      "url": "https://buffer.com/pricing"
+    },
+    {
+      "label": "Publer Official Plans",
+      "url": "https://publer.com/plans"
+    },
+    {
+      "label": "CoSchedule Official Pricing",
+      "url": "https://coschedule.com/pricing"
+    },
+    {
+      "label": "Agorapulse Official Pricing",
+      "url": "https://www.agorapulse.com/pricing/"
+    },
+    {
+      "label": "Sprout Social Official Pricing",
+      "url": "https://sproutsocial.com/pricing/"
+    },
+    {
+      "label": "Hootsuite Official Plans",
+      "url": "https://www.hootsuite.com/plans"
+    },
+    {
+      "label": "Vista Social Official Pricing",
+      "url": "https://vistasocial.com/pricing/"
+    },
+    {
+      "label": "ContentStudio Official Pricing",
+      "url": "https://contentstudio.io/pricing"
+    },
+    {
+      "label": "SocialBee Official Pricing",
+      "url": "https://socialbee.com/pricing/"
+    },
+    {
+      "label": "Social Champ Official Pricing",
+      "url": "https://www.socialchamp.com/pricing/"
+    },
+    {
+      "label": "Postiz Official Pricing",
+      "url": "https://postiz.com/pricing"
+    },
+    {
+      "label": "Mixpost Official Pricing",
+      "url": "https://mixpost.app/pricing"
+    },
+    {
+      "label": "SocioBoard 5.0 Open-Source Repository",
+      "url": "https://github.com/socioboard/Socioboard-5.0"
+    }
+  ]
+}

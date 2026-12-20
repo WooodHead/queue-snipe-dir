@@ -1,0 +1,524 @@
+{
+  "slug": "social-scheduler-migration-rfp-checklist",
+  "title": "Social Scheduler Migration & API Approval RFP Checklist for 2026",
+  "summary": "Check token re-auth rules, Reels/TikTok direct publishing, client approvals, and history export before locking annual billing.",
+  "updatedAt": "2026-12-20",
+  "readMinutes": 8,
+  "intro": "Switching social media schedulers looks simple during a polished 20-minute sales demo, yet most failed migrations surface only after an annual contract is signed. Broken Instagram Reels auto-publishing, expired OAuth tokens that require chasing busy client founders for passwords, missing approval histories, and non-exportable media libraries turn a cost-saving switch into a chaotic operational incident. This checklist translates real agency procurement risks into a repeatable RFP rubric you can send to every shortlisted vendor before locking annual prepay billing. All platform prices referenced in Table 4 come directly from verified official pricing pages checked on 2026-12-20. USD totals are strictly for internal software budgeting—excluding taxes, paid ad spend, SMS or listening add-ons, extra AI credits, and self-hosting labor—and written vendor quotes always govern. Nothing here constitutes formal legal advice; consult qualified counsel or procurement specialists before signing binding enterprise contracts.",
+  "sections": [
+    {
+      "heading": "Why Annual Lock-In Amplifies Migration Mistakes",
+      "paragraphs": [
+        "Almost every social scheduler encourages annual billing with visible monthly discounts. Buffer drops Team from $12 to $10 per channel per month ($240 saved annually on 10 channels), Publer drops Professional starting rates from $5 to $4 per channel ($108 saved annually on 10 accounts with the 10th free), NapoleonCat Standard saves $120/year ($79 vs $89 monthly), and Agorapulse Standard saves $240 per user each year. On higher-priced suites, annual prepayment ties up thousands of dollars upfront: 3 seats on Sprout Social Standard already total $7,164/year at the listed $199/seat/month run rate before verifying any enterprise discount.",
+        "Never trade 12 months of cash flexibility for a 10% to 20% discount until your team verifies direct publishing, client approval paths, and token stability on real client accounts for at least 30 days. Starting with a single monthly billing cycle—or a free tier such as Buffer's 3 free channels, Publer's 3 free accounts (excluding X), Metricool's 1 free brand, Zoho Social's 1 free brand, or Planable's first 50 free posts—costs far less than discovering a publishing blocker three months into a non-refundable annual commitment."
+      ]
+    },
+    {
+      "heading": "OAuth Token Expiration, Re-Auth Ownership, and Client Access",
+      "paragraphs": [
+        "Social platforms periodically expire third-party authorization tokens or invalidate them whenever a client changes a password, enables two-factor authentication, or adjusts Meta Business Portfolio roles. The RFP question is not whether tokens ever disconnect—they always do—but how gracefully the scheduler notifies you, pauses queued items, and lets a client reconnect without handing you their personal login credentials.",
+        "Ask every vendor to demonstrate its client reconnection link live during the pilot. Strong agency tools such as Cloud Campaign, Sendible, SocialPilot, and Loomly allow an agency account manager to email a scoped self-service reconnect URL directly to the brand owner so tokens refresh without password sharing. Verify also whether reconnection alerts go to Slack, email, or a specific account owner—and whether a failed scheduled post gets retried or simply marked missed with an instant notification before campaign launch windows expire."
+      ],
+      "bullets": [
+        "Confirm who owns the underlying Business Portfolio or Page Admin role before disconnecting the old tool.",
+        "Verify multi-user role separation so departing staff can be revoked without breaking client OAuth tokens.",
+        "Check whether client owners can re-authenticate expired connections without needing an agency-paid user seat.",
+        "Document passwordless two-factor recovery steps for every client brand during onboarding week."
+      ]
+    },
+    {
+      "heading": "Direct Publishing vs Mobile Reminders: API Verification",
+      "paragraphs": [
+        "Vendors often advertise 'Instagram, TikTok, and LinkedIn support' while burying critical workflow caveats in help-center footnotes. Some formats publish straight through official APIs without human intervention; others degrade into push-notification reminders sent to a staff phone where someone must manually tap 'post' at 7:00 p.m. on Sunday. Your RFP must require vendors to confirm format-level support directly against official platform APIs rather than marketing banners.",
+        "For Instagram and Facebook, verify behavior against the Meta Graph API documentation—specifically Reels with custom cover frames, multi-image carousels, tagged accounts, location tags, collaborator invites, and first-comment scheduling. For TikTok, verify direct video publishing versus inbox draft handoff under the TikTok Content Posting API, including how privacy settings, duet/stitch toggles, and commercial-content disclosures work at publish time. For LinkedIn, verify company-page posts, multi-image/document carousels, @mentions, and edit/delete capabilities supported by the LinkedIn Community Management API. Never accept verbal promises of 'coming next quarter' as a passing RFP score, and avoid relying on any undocumented scraping workaround that violates platform terms."
+      ]
+    },
+    {
+      "heading": "Client Approval Workflows, Audit Logs, and Brand Separation",
+      "paragraphs": [
+        "Approving content safely is just as important as pushing pixels to an API. During your pilot, upload a realistic week of drafts containing mixed formats (one Reel, one LinkedIn PDF carousel, one single image, and one multi-post thread) and test the entire review cycle with a non-technical client stakeholder. Measure how many clicks it takes them to request a copy edit, approve a revised draft, and confirm that an approved version cannot be overwritten silently afterward.",
+        "Audit logs protect agencies when clients dispute what was approved before launch. Require every shortlisted tool to retain timestamped records showing who drafted the caption, who edited the media, who approved the final revision, and who pushed the scheduled post live. Verify brand-isolation permissions too: a junior contractor assigned to Brand A should never see Brand B's drafts, private messages, or client approval comments. Check whether unlimited-user plans—such as Planable, Cloud Campaign, Sendible, Loomly Beyond, SocialPilot Agency Plus, Social Champ Agency, or Buffer Team—include granular client-facing roles rather than granting all reviewers broad editing access."
+      ]
+    },
+    {
+      "heading": "Historical Exports, Media Portability, and Exit Clauses",
+      "paragraphs": [
+        "Every RFP written in 2026 should plan for the day you leave the new tool too. Before leaving your current scheduler, verify what formats export cleanly: published post copy, timestamps, live permalinks, channel identifiers, campaign tags, UTM parameters, approval comment threads, and historical engagement snapshots. Check especially whether exported CSV files include downloadable direct links to original high-resolution videos and images—or merely low-resolution thumbnails that expire 24 hours after account cancellation.",
+        "Review contract exit mechanics alongside data portability. Confirm cancellation notice windows (30 vs 60 days), auto-renewal opt-out dates, mid-term downgrade rules when a client cancels a retainer, and data-retention periods after subscription termination. Ask whether the vendor can export queued future drafts in a structured CSV or JSON schema so you never have to re-upload a full month of scheduled campaigns by hand. Keep a local backup copy of final approved masters in cloud object storage completely independent of any scheduling vendor."
+      ]
+    },
+    {
+      "heading": "The 4-Week Parallel Migration Pilot Protocol",
+      "paragraphs": [
+        "Big-bang cutovers on Friday afternoon guarantee weekend fire drills. Run a structured four-week parallel pilot instead, keeping your legacy tool live for approved campaigns while validating the shortlisted replacement on non-critical test posts and two cooperative client brands before switching the entire roster.",
+        "Week 1 covers inventory and exports: catalog every brand, channel, Meta/TikTok/LinkedIn admin owner, UTM convention, recurring evergreen queue, and automated monthly PDF report. Export full CSV post history and media masters before touching credentials. Week 2 validates OAuth onboarding and direct publishing: connect sandbox and pilot channels, schedule real Reels, TikTok videos, and LinkedIn carousels, test one deliberate password-change reconnect, and verify published output directly on native apps. Week 3 tests human workflows: invite internal writers and external client approvers to review drafts, check comment timestamps, run role-isolation checks across two client brands, and compare exported analytics reports side by side with the legacy tool. Week 4 executes cutover: migrate remaining queues, monitor the first seven days of live posts daily, keep the old tool on monthly read-only or minimum tier briefly if needed for archival verification, and cancel legacy auto-renewal inside the required notice window."
+      ]
+    },
+    {
+      "heading": "Budgeting Scope, Written Quotes, and Self-Hosted Caveats",
+      "paragraphs": [
+        "Procurement teams sometimes evaluate open-source alternatives—such as Postiz ($0 self-hosted license; Cloud $29/month+), Mixpost Lite ($0 license; Cloud $29/month+), or SocioBoard on GitHub—inside the same RFP spreadsheet as managed SaaS. Remember that open-source tools require your own developer team to register, review, and maintain direct Meta, TikTok, and LinkedIn API apps, handle server uptime, secure encrypted OAuth tokens, and patch breaking platform changes. Price that engineering responsibility honestly alongside managed subscriptions before calling self-hosting cheaper.",
+        "Finally, remember that all USD figures listed in Table 4 come from public pricing pages checked on 2026-12-20 strictly for internal software budgeting. Estimates exclude applicable taxes, paid social ad spend, SMS approvals, social listening add-ons, extra AI credits, and hosting labor. Require every finalist to submit a written quote locking seat counts, workspace limits, overage formulas, tax treatment, and renewal-cap terms. This RFP checklist serves informational budgeting purposes only and is not formal legal counsel."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1: API & Direct-Publishing RFP Verification Matrix",
+      "headers": [
+        "Channel / Official API Reference",
+        "Mandatory RFP Question",
+        "Live Pilot Test Required",
+        "Red Flag / Reject Trigger"
+      ],
+      "rows": [
+        [
+          "Instagram & Facebook (Meta Graph API)",
+          "Which formats publish directly (Reels, covers, carousels, Stories, tags, first comment)?",
+          "Publish 1 Reel + 1 carousel + 1 scheduled comment on a test Business account",
+          "Unannounced push-reminder fallback on advertised auto-post formats"
+        ],
+        [
+          "TikTok (Content Posting API)",
+          "Direct publish vs creator-inbox draft handoff? Are privacy & commercial flags settable?",
+          "Post 1 unlisted/private or live test video and check audio, caption, and settings",
+          "Tool asks for TikTok account password instead of OAuth"
+        ],
+        [
+          "LinkedIn (Community Management API)",
+          "Are Company Page posts, PDF document carousels, @mentions, and personal profiles supported?",
+          "Schedule 1 PDF carousel + 1 @mention post and confirm rendering natively",
+          "No OAuth token health warning or broken company-page permissions"
+        ],
+        [
+          "X / Other Networks",
+          "Is X included in base price or billed/excluded separately? What about YouTube Shorts & Pinterest?",
+          "Connect every active client network used in the past 90 days",
+          "Hidden per-network exclusion (e.g., verify X exclusions on free tiers)"
+        ],
+        [
+          "OAuth Token Recovery",
+          "Can brand owners re-auth expired tokens via self-service link without paid seats?",
+          "Force-revoke access on a test page and time full recovery end to end",
+          "Requires agency staff to collect client passwords or 2FA codes"
+        ],
+        [
+          "Failure Alerts & Retries",
+          "How quickly are failed scheduled posts alerted (email/Slack) and can queues retry safely?",
+          "Induce 1 expired-token publish attempt and record alert latency",
+          "Silent post failure discovered only after client complains"
+        ]
+      ]
+    },
+    {
+      "title": "Table 2: Data Export, Media Retention & Contract Exit Checklist",
+      "headers": [
+        "Export / Exit Item",
+        "Why It Matters",
+        "Minimum Acceptable Format",
+        "Pre-Signature Verification"
+      ],
+      "rows": [
+        [
+          "Published post history",
+          "Preserves copy, dates, campaign tags, and live permalinks for client QBRs",
+          "CSV or JSON with UTC timestamps and post URLs",
+          "Export 90 days from trial/sandbox before migrating"
+        ],
+        [
+          "Scheduled future queue",
+          "Prevents rebuilding next month's calendar manually when switching tools",
+          "CSV/JSON carrying caption, media ref, channel, and date",
+          "Confirm import-mapping guide exists with vendor"
+        ],
+        [
+          "Uploaded media library",
+          "Avoids losing edited Reels, covers, and licensed photography",
+          "Direct persistent URLs or bulk ZIP of originals",
+          "Verify links remain valid after account downgrade"
+        ],
+        [
+          "Approval audit logs",
+          "Protects agency during brand/compliance copy disputes",
+          "Timestamped user action history (draft → edit → approve)",
+          "Confirm logs export with revision text, not screenshots only"
+        ],
+        [
+          "Analytics & client reports",
+          "Ensures continuity across YoY performance comparisons",
+          "Raw CSV metrics plus scheduled PDF samples",
+          "Cross-check 3 metrics against native platform insights"
+        ],
+        [
+          "Renewal & notice clauses",
+          "Prevents unwanted automatic 12-month billing lock-in",
+          "Written MSA/order form with clear opt-out window",
+          "Confirm exact notice deadline (30 vs 60 days) and refund rules"
+        ]
+      ]
+    },
+    {
+      "title": "Table 3: Weighted Migration RFP Scoring Rubric (100 Points)",
+      "headers": [
+        "Evaluation Category",
+        "Weight",
+        "Pass (Full Points)",
+        "Conditional (Half)",
+        "Fail / Blocker (0)"
+      ],
+      "rows": [
+        [
+          "API & direct publishing fidelity",
+          "25 pts",
+          "All core Meta/TikTok/LinkedIn formats auto-publish in live pilot",
+          "Minor non-core format requires manual mobile tap",
+          "Core client format broken or uses password scraping"
+        ],
+        [
+          "Client approvals & brand isolation",
+          "20 pts",
+          "Free external approvers, audit log, strict workspace isolation",
+          "Approvals work but lack clean role separation or logs",
+          "Clients must buy paid seats or see other brands"
+        ],
+        [
+          "24-month total cost formula",
+          "20 pts",
+          "Predictable overage math incl. +50% brand & channel growth",
+          "Reasonable launch cost, opaque custom tier above cap",
+          "Surprise per-seat spike or undisclosed add-on fees"
+        ],
+        [
+          "Export & exit portability",
+          "15 pts",
+          "CSV/JSON history, queued posts, audit logs & original media export",
+          "Post history exports; media requires separate download",
+          "No structured export or locked historical data"
+        ],
+        [
+          "Token security, SSO & recovery",
+          "10 pts",
+          "Self-service client reconnect links, 2FA/SSO, instant failure alerts",
+          "Email alerts only; manual client coordination",
+          "Shared passwords required or silent publish failures"
+        ],
+        [
+          "Analytics & white-label reports",
+          "5 pts",
+          "Matches core KPIs cleanly with shareable client PDF/link",
+          "Requires light manual formatting before QBRs",
+          "Major metric discrepancies vs native analytics"
+        ],
+        [
+          "Support SLA & onboarding",
+          "5 pts",
+          "Documented migration guide & responsive chat/email SLA",
+          "Email-only support with slower response",
+          "No migration assistance or unreachable support"
+        ]
+      ]
+    },
+    {
+      "title": "Table 4: Illustrative 12-Month Billing Exposure Before Signing (Verified 2026-12-20)",
+      "headers": [
+        "Platform & Verified Tier",
+        "Published Monthly / Annual Basis",
+        "Illustrative Annual Cash Outlay",
+        "Annual Savings Note",
+        "Pilot-First Tip"
+      ],
+      "rows": [
+        [
+          "Buffer Essentials (10 ch, 1 user)",
+          "$5/ch/mo annual ($6 monthly)",
+          "$600/yr ($720 monthly)",
+          "Saves $120/yr",
+          "Test on Free forever (3 ch, 10 queued posts each)"
+        ],
+        [
+          "Buffer Team (10 ch, unlim. users)",
+          "$10/ch/mo annual ($12 monthly)",
+          "$1,200/yr ($1,440 monthly)",
+          "Saves $240/yr",
+          "Run 1 month at $120 before annualizing"
+        ],
+        [
+          "Publer Pro (10 accts → 9 billable)",
+          "Starts $4/ch/mo annual ($5 monthly)",
+          "From $432/yr ($540 monthly)",
+          "Saves $108/yr (est.)",
+          "Test on Free 3 accts (excl. X) first"
+        ],
+        [
+          "Hypefury Flexible (5 ch)",
+          "$60/yr/ch ($6/ch monthly)",
+          "$300/yr ($360 monthly)",
+          "Saves $60/yr",
+          "Creator tier lists $190/yr ($19/mo)"
+        ],
+        [
+          "Planable Basic (3 ws, ≤4p/60p)",
+          "$33/ws/mo (unlim. users)",
+          "$1,188/yr (12 × $99)",
+          "Verify annual quote",
+          "First 50 posts free across workspaces"
+        ],
+        [
+          "Cloud Campaign Team (5 brands)",
+          "$199/mo (unlim. users/accts)",
+          "$2,388/yr (12 × $199)",
+          "Verify annual quote",
+          "+$29/extra brand; pilot 1 month before locking"
+        ],
+        [
+          "SocialPilot Agency Plus (50 accts)",
+          "$200/mo (unlim. users)",
+          "$2,400/yr (12 × $200)",
+          "Verify annual quote",
+          "+$4/extra account above 50"
+        ],
+        [
+          "Loomly Starter / Beyond (annual)",
+          "Starter $49/mo; Beyond $249/mo",
+          "$588/yr / $2,988/yr",
+          "Annual rates listed",
+          "Starter 12 accts/3u; Beyond 60 accts/unlim."
+        ],
+        [
+          "Vista Social Pro / Advanced",
+          "Pro $80/mo ($950/yr); Adv $160 ($1,910/yr)",
+          "$950/yr / $1,910/yr",
+          "Saves $10/yr vs 12×mo",
+          "Pro 15 prof/2u; Adv 30 prof/3u"
+        ],
+        [
+          "ContentStudio Advanced (promo)",
+          "$42/mo annual (regular $69/mo)",
+          "$504/yr ($828 regular)",
+          "Saves $324/yr (promo)",
+          "Confirm post-promo renewal price in writing"
+        ],
+        [
+          "SocialBee Accelerate / Pro",
+          "Accel $40.83/mo; Pro $82.50/mo",
+          "$490/yr / $990/yr",
+          "Annual prices listed",
+          "Pro includes 25 profiles, 3 users, 5 ws"
+        ],
+        [
+          "Social Champ Std / Pro / Agency",
+          "$23.20 / $47.20 / $119.20/mo annual",
+          "$278.40 / $566.40 / $1,430.40/yr",
+          "Annual rates listed",
+          "Agency covers 30 channels, unlim. users"
+        ],
+        [
+          "CoSchedule Agency (base 2u/5p)",
+          "$49/mo annual",
+          "$588/yr base",
+          "Annual rate listed",
+          "Add +$29/extra seat & +$5/extra profile"
+        ],
+        [
+          "Later Starter / Growth (annual)",
+          "$18.75/mo / $37.50/mo",
+          "$225/yr / $450/yr",
+          "Annual rates listed",
+          "Starter 1 set (8 prof); Growth 2 sets (16 prof)"
+        ],
+        [
+          "Planoly Starter / Growth (annual)",
+          "$24/mo / $38/mo",
+          "$288/yr / $456/yr",
+          "Annual rates listed",
+          "Starter 1 set/1u; Growth 2 sets/2u"
+        ],
+        [
+          "Zoho Social Standard (annual)",
+          "$10/mo (1 brand, 14 ch, 1 user)",
+          "$120/yr",
+          "Annual rate listed",
+          "Free tier supports 1 brand, 6 channels"
+        ],
+        [
+          "NapoleonCat Standard (2 users)",
+          "$79/mo annual ($89 monthly)",
+          "$948/yr ($1,068 monthly)",
+          "Saves $120/yr",
+          "Verify profile count in live quote"
+        ],
+        [
+          "Agorapulse Standard (3 users)",
+          "$79/user/mo annual",
+          "$2,844/yr (3×$79×12)",
+          "Saves $240/yr per user",
+          "Confirm included profile cap & exit notice"
+        ],
+        [
+          "Statusbrew Lite / Standard",
+          "Lite $69/mo; Std $129/mo",
+          "$828/yr / $1,548/yr (12×mo)",
+          "Verify annual quote",
+          "Lite 1u/5p; Std 3u/10p"
+        ],
+        [
+          "Sprout Social Standard (3 seats)",
+          "$199/seat/mo (5 prof noted)",
+          "$7,164/yr (12×3×$199)",
+          "Verify annual quote",
+          "Pro $299/seat/mo; Adv $399/seat/mo"
+        ],
+        [
+          "Hootsuite Std (3 users, 10 accts)",
+          "$99/user/mo",
+          "$3,564/yr (12×3×$99)",
+          "Verify annual quote",
+          "Ess $69/mo (1u/5a); Pro $199/u; Adv $399/u"
+        ]
+      ]
+    }
+  ],
+  "caseStudy": {
+    "title": "Case Study: 4-Week Parallel Migration Pilot for a 10-Brand Agency",
+    "summary": "A 10-brand, 4-person agency running 40 social channels prepares to renew a seat-priced suite whose 4-seat Standard base run rate is $796/month ($9,552/year illustrative at $199/seat/month; written quotes vary by contract). Instead of jumping straight into a new 12-month contract, the agency executes a 4-week parallel pilot comparing flat/workspace alternatives before cancelling legacy auto-renewal.",
+    "steps": [
+      "Week 1 — Audit & Archive (Days 1–5): Inventory all 40 accounts, verify client Meta/TikTok/LinkedIn admin owners, download 12 months of CSV post history plus original approved video assets, and confirm the legacy vendor's written cancellation deadline (30–60 days before renewal).",
+      "Week 2 — Sandbox API & Token Stress Test (Days 6–12): Shortlist SocialPilot Agency Plus ($200/mo, 50 accts, unlim. users), Loomly Beyond ($249/mo annual, 60 accts, unlim. users), Cloud Campaign Team ($344/mo for 10 brands, unlim. accts/users), and Buffer Team ($400/mo annual for 40 ch). Connect 2 cooperative pilot brands and test 1 Instagram Reel with custom cover, 1 TikTok video, 1 LinkedIn PDF carousel, and 1 forced OAuth token reconnect.",
+      "Week 3 — Approval & Reporting Shadow Run (Days 13–21): Score each vendor with the 100-point rubric. Invite 2 real client stakeholders to review and revise a full week of drafts via external approval links without paid seats, test role isolation between Brand A and Brand B, and verify analytics metrics against native platform exports.",
+      "Week 4 — Cutover & Legacy Cancellation (Days 22–30): Migrate remaining 8 brands into the winning tool on an initial monthly cycle (avoiding full-year cash lock-in until 60 stable live days pass). Monitor every scheduled post daily for 7 days, archive final legacy invoices and CSV exports, and submit written non-renewal confirmation on the $796+/mo seat suite.",
+      "Resulting Run-Rate Spread: Moving from $796/mo ($9,552/yr base) to SocialPilot Agency Plus ($200/mo, $2,400/yr), Loomly Beyond ($249/mo, $2,988/yr), or Cloud Campaign Team ($344/mo, $4,128/yr) frees roughly $5,424 to $7,152/yr in illustrative software run rate while keeping one overlap month safely under $350."
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Should we sign an annual contract immediately to capture the 10%–20% discount?",
+      "a": "No. Always run at least one 30-day pilot on monthly billing or a free tier (such as Buffer's 3 channels, Publer's 3 accounts excluding X, Metricool's 1 brand, or Planable's first 50 posts) across real Reels, TikToks, and LinkedIn posts before committing 12 months of upfront cash."
+    },
+    {
+      "q": "What is the single biggest API failure mode during scheduler migrations?",
+      "a": "Discovering after signature that an advertised network drops down to manual mobile push reminders for key formats (such as Reels covers, carousels, tagged accounts, or TikTok commercial disclosures) instead of publishing directly through the official Meta Graph API, TikTok Content Posting API, or LinkedIn Community Management API."
+    },
+    {
+      "q": "How do we prevent clients from sharing raw Instagram or TikTok passwords?",
+      "a": "Require self-service OAuth reconnection links in your RFP. When a token expires after a client password change or 2FA reset, the brand owner clicks one secure link, authenticates natively with Meta, TikTok, or LinkedIn, and restores publishing access without buying a paid user seat or texting passwords."
+    },
+    {
+      "q": "Does open-source self-hosting eliminate API approval risk?",
+      "a": "No—it shifts that burden to your internal engineering team. Self-hosted Postiz, Mixpost Lite, or SocioBoard carry $0 software license fees, yet your developers still have to apply for official Meta/TikTok/LinkedIn API approvals, keep servers patched, manage encrypted tokens, and fix breaking API updates."
+    },
+    {
+      "q": "What historical data should be exported before cancelling our legacy scheduler?",
+      "a": "Export at least 12 months of published post copy, timestamps, live permalinks, campaign/UTM tags, analytics CSVs, scheduled future drafts, approval audit logs, and direct original-resolution media files—not just screenshots or expiring thumbnails."
+    },
+    {
+      "q": "Why should we check 'from $X' or promotional pricing closely in RFPs?",
+      "a": "Promotional rates such as ContentStudio Advanced ($42/mo annual vs $69/mo regular) and starting floors like Metricool ($20/mo+ or $53/mo+) may shift on renewal or expand once team seats, approvals, or brand counts rise. Ask the vendor to state both year-one and year-two renewal caps in writing."
+    },
+    {
+      "q": "Does this migration checklist include formal legal advice or exact vendor quotes?",
+      "a": "No. Prices are verified 2026-12-20 official public figures intended solely for internal software budgeting, excluding taxes, ad spend, SMS/listening add-ons, extra AI credits, and hosting labor. Written vendor quotes govern procurement, and qualified counsel should review any binding Master Services Agreement."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Meta Graph API — Instagram Platform Documentation",
+      "url": "https://developers.facebook.com/docs/instagram-platform/"
+    },
+    {
+      "label": "TikTok Content Posting API — Get Started",
+      "url": "https://developers.tiktok.com/doc/content-posting-api-get-started/"
+    },
+    {
+      "label": "LinkedIn Community Management API — Posts API",
+      "url": "https://learn.microsoft.com/en-us/linkedin/marketing/community-management/shares/posts-api"
+    },
+    {
+      "label": "Buffer Official Pricing",
+      "url": "https://buffer.com/pricing"
+    },
+    {
+      "label": "Publer Official Plans",
+      "url": "https://publer.com/plans"
+    },
+    {
+      "label": "Cloud Campaign Official Pricing",
+      "url": "https://www.cloudcampaign.com/pricing"
+    },
+    {
+      "label": "Planable Official Pricing",
+      "url": "https://planable.io/pricing/"
+    },
+    {
+      "label": "Sendible Official Pricing",
+      "url": "https://www.sendible.com/pricing"
+    },
+    {
+      "label": "SocialPilot Official Plans",
+      "url": "https://www.socialpilot.co/plans"
+    },
+    {
+      "label": "Loomly Official Pricing",
+      "url": "https://www.loomly.com/pricing"
+    },
+    {
+      "label": "Agorapulse Official Pricing",
+      "url": "https://www.agorapulse.com/pricing/"
+    },
+    {
+      "label": "Sprout Social Official Pricing",
+      "url": "https://sproutsocial.com/pricing/"
+    },
+    {
+      "label": "Hootsuite Official Plans",
+      "url": "https://www.hootsuite.com/plans"
+    },
+    {
+      "label": "Statusbrew Official Pricing",
+      "url": "https://statusbrew.com/pricing"
+    },
+    {
+      "label": "NapoleonCat Official Pricing",
+      "url": "https://napoleoncat.com/pricing/"
+    },
+    {
+      "label": "ContentStudio Official Pricing",
+      "url": "https://contentstudio.io/pricing"
+    },
+    {
+      "label": "Vista Social Official Pricing",
+      "url": "https://vistasocial.com/pricing/"
+    },
+    {
+      "label": "SocialBee Official Pricing",
+      "url": "https://socialbee.com/pricing/"
+    },
+    {
+      "label": "Later Official Pricing",
+      "url": "https://later.com/pricing/"
+    },
+    {
+      "label": "Planoly Official Pricing",
+      "url": "https://www.planoly.com/pricing"
+    },
+    {
+      "label": "Zoho Social Official Pricing",
+      "url": "https://www.zoho.com/social/pricing.html"
+    },
+    {
+      "label": "Hypefury Official Pricing",
+      "url": "https://hypefury.com/pricing"
+    },
+    {
+      "label": "Postiz Official Pricing",
+      "url": "https://postiz.com/pricing"
+    },
+    {
+      "label": "Mixpost Official Pricing",
+      "url": "https://mixpost.app/pricing"
+    },
+    {
+      "label": "SocioBoard 5.0 Open-Source Repository",
+      "url": "https://github.com/socioboard/Socioboard-5.0"
+    }
+  ]
+}
