@@ -120,29 +120,46 @@ export function createWindseedAccountHook(productId: string, fallbackOrigin: str
 
     const startCheckout = useCallback(
       async (planSlug: "pro" | "featured", submissionId?: string) => {
-        if (!account.loggedIn) {
-          startGoogleSignIn();
-          return { ok: false, error: "Redirecting to Google Sign-In..." };
-        }
-        const res = await fetch("/api/account/checkout", {
+        // 免前置登录直连主站收银台，已登录自动附带凭证并按套餐应用优惠码（WELCOME25 / FOUNDER30）
+        const origin = (account.windseedOrigin || "https://windseed.app").replace(/\/$/, "");
+        const discountCode = planSlug === "featured" ? "FOUNDER30" : "WELCOME25";
+        const res = await fetch(`${origin}/api/account/guest-checkout`, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           credentials: "include",
-          body: JSON.stringify({ planSlug, ...(submissionId ? { submissionId } : {}) }),
+          body: JSON.stringify({
+            productId,
+            planSlug,
+            ...(submissionId ? { referenceId: submissionId } : {}),
+            discountCode,
+            source: `${productId}-${planSlug}`,
+          }),
         });
         const data = (await res.json().catch(() => ({}))) as {
           checkoutUrl?: string;
           url?: string;
+          alreadyOwned?: boolean;
           error?: string;
         };
+        if (data.alreadyOwned) {
+          await refresh();
+          return { ok: true };
+        }
         const checkoutUrl = data.checkoutUrl || data.url;
         if (res.ok && checkoutUrl) {
-          window.location.href = checkoutUrl;
-          return { ok: true };
+          try {
+            const host = new URL(checkoutUrl).hostname.toLowerCase();
+            if (host === "dodopayments.com" || host.endsWith(".dodopayments.com")) {
+              window.location.href = checkoutUrl;
+              return { ok: true };
+            }
+          } catch {
+            // 忽略异常结账地址
+          }
         }
         return { ok: false, error: data.error || "Unable to start checkout right now." };
       },
-      [account.loggedIn, startGoogleSignIn]
+      [account.windseedOrigin, refresh]
     );
 
     return { account, refresh, startGoogleSignIn, signOut, startCheckout };

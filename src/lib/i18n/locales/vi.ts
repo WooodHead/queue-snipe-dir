@@ -83,7 +83,7 @@ export default {
   tierFreeF3: "Công thức động theo kênh, ghế và thương hiệu",
   tierProTag: "Bảng tính đầy đủ ($12)",
   tierProSub: "Mua một lần",
-  tierProBtn: "Mua bảng tính · Google",
+  tierProBtn: "Mua bảng tính",
   tierProDownloadBtn: "Tải bảng tính đầy đủ (.xlsx)",
   tierProF1: "Toàn bộ công cụ xác minh và quy tắc giá mới nhất",
   tierProF2: "Bảng mở rộng theo kênh, ghế và thương hiệu",

@@ -83,7 +83,7 @@ export default {
   tierFreeF3: "Formules dynamiques canaux, sièges et marques",
   tierProTag: "Classeur complet ($12)",
   tierProSub: "Achat unique",
-  tierProBtn: "Acheter · Google",
+  tierProBtn: "Acheter",
   tierProDownloadBtn: "Télécharger le classeur complet (.xlsx)",
   tierProF1: "Tous les outils vérifiés et règles tarifaires actives",
   tierProF2: "Tableaux d'évolution par canal, siège et marque",

@@ -83,7 +83,7 @@ export default {
   tierFreeF3: "Dynamische formules voor kanalen, gebruikers en merken",
   tierProTag: "Volledige werkmap ($12)",
   tierProSub: "Eenmalige aankoop",
-  tierProBtn: "Koop werkmap · Google",
+  tierProBtn: "Koop werkmap",
   tierProDownloadBtn: "Volledige werkmap downloaden (.xlsx)",
   tierProF1: "Alle geverifieerde tools en actuele prijsregels",
   tierProF2: "Schaaltabellen voor kanaal, gebruiker en merk",

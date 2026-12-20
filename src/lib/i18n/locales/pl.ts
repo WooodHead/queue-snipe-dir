@@ -83,7 +83,7 @@ export default {
   tierFreeF3: "Dynamiczne formuły kanałów, miejsc i marek",
   tierProTag: "Pełny arkusz ($12)",
   tierProSub: "Jednorazowy zakup",
-  tierProBtn: "Kup arkusz · Google",
+  tierProBtn: "Kup arkusz",
   tierProDownloadBtn: "Pobierz pełny arkusz (.xlsx)",
   tierProF1: "Wszystkie zweryfikowane narzędzia i aktualne zasady cen",
   tierProF2: "Tabele skalowania kanałów, miejsc i marek",

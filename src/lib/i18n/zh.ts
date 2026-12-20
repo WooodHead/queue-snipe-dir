@@ -83,7 +83,7 @@ export const zhLabels: LabelDict = {
   tierFreeF3: "含账号、席位与品牌动态公式",
   tierProTag: "完整工作簿 ($12)",
   tierProSub: "一次买断",
-  tierProBtn: "购买工作簿 · Google 登录",
+  tierProBtn: "购买工作簿",
   tierProDownloadBtn: "下载完整工作簿 (.xlsx)",
   tierProF1: "全部已核实工具与实时定价规则",
   tierProF2: "账号、席位与品牌多维扩容对照表",

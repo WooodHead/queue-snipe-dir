@@ -115,12 +115,14 @@ export function PricingPage({ locale }: { locale: SiteLocale }) {
 
   useEffect(() => { trackEvent("pricing_view", "pricing"); }, []);
 
+  // 免前置登录直接发起结账
   const buyPro = async () => {
-    if (!account.loggedIn) { window.location.href = loginHref(account.windseedOrigin, "/pricing", locale); return; }
     setBusy(true); setMsg(""); trackEvent("checkout_started", "pro");
     const res = await startCheckout("pro");
     if (!res.ok) { setMsg(res.error ?? "Checkout unavailable right now."); setBusy(false); }
   };
+
+  const zh = locale === "zh" || locale === "zh-tw";
 
   return (
     <main className="qs-wrap">
@@ -156,6 +158,17 @@ export function PricingPage({ locale }: { locale: SiteLocale }) {
         </div>
       </div>
 
+      {/* 未登录用户保留次级 Google 登录入口，便于已购用户恢复权限 */}
+      {!account.loggedIn && (
+        <p className="qs-mt" style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 12 }}>
+          <span className="qs-muted">
+            {zh ? "已有 Pro？使用 Google 登录恢复权限。" : "Already own Pro? Sign in to restore access."}
+          </span>
+          <a href={loginHref(account.windseedOrigin, "/pricing", locale)} className="qs-btn-outline">
+            {t.googleSignIn}
+          </a>
+        </p>
+      )}
       {msg && <p className="qs-mt" role="alert" style={{ color: "#9f1239", fontWeight: 600 }}>{msg}</p>}
       <p className="qs-disclaimer">{t.detailDisclaimer}</p>
     </main>

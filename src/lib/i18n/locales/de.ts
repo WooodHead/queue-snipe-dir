@@ -83,7 +83,7 @@ export default {
   tierFreeF3: "Dynamische Kanal-, Sitzplatz- & Markenformeln",
   tierProTag: "Vollständige Mappe ($12)",
   tierProSub: "Einmalzahlung",
-  tierProBtn: "Mappe kaufen · Google",
+  tierProBtn: "Mappe kaufen",
   tierProDownloadBtn: "Vollständige Mappe herunterladen (.xlsx)",
   tierProF1: "Alle geprüften Tools und aktuellen Preisregeln",
   tierProF2: "Skalierungstabellen nach Kanal, Sitzplatz & Marke",

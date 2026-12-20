@@ -83,7 +83,7 @@ export default {
   tierFreeF3: "內含帳號、席次與品牌動態公式",
   tierProTag: "完整活頁簿 ($12)",
   tierProSub: "一次買斷",
-  tierProBtn: "購買活頁簿 · Google",
+  tierProBtn: "購買活頁簿",
   tierProDownloadBtn: "下載完整活頁簿 (.xlsx)",
   tierProF1: "全部已核實工具與即時價格規則",
   tierProF2: "帳號、席次與品牌擴編對照表",

@@ -83,7 +83,7 @@ export default {
   tierFreeF3: "Rumus dinamis saluran, kursi & merek",
   tierProTag: "Buku kerja lengkap ($12)",
   tierProSub: "Pembelian satu kali",
-  tierProBtn: "Beli buku kerja · Google",
+  tierProBtn: "Beli buku kerja",
   tierProDownloadBtn: "Unduh buku kerja lengkap (.xlsx)",
   tierProF1: "Semua alat terverifikasi dan aturan harga aktif",
   tierProF2: "Tabel penskalaan saluran, kursi & merek",

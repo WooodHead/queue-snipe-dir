@@ -83,7 +83,7 @@ export default {
   tierFreeF3: "Formule dinamiche per canali, postazioni e brand",
   tierProTag: "Cartella completa ($12)",
   tierProSub: "Acquisto unico",
-  tierProBtn: "Acquista · Google",
+  tierProBtn: "Acquista",
   tierProDownloadBtn: "Scarica cartella completa (.xlsx)",
   tierProF1: "Tutti i tool verificati e le regole di prezzo attuali",
   tierProF2: "Tabelle di crescita per canale, postazione e brand",

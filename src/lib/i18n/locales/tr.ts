@@ -83,7 +83,7 @@ export default {
   tierFreeF3: "Dinamik kanal, koltuk ve marka formülleri",
   tierProTag: "Tam çalışma kitabı ($12)",
   tierProSub: "Tek seferlik ödeme",
-  tierProBtn: "Satın al · Google",
+  tierProBtn: "Satın al",
   tierProDownloadBtn: "Tam kitabı indir (.xlsx)",
   tierProF1: "Tüm doğrulanmış araçlar ve güncel fiyat kuralları",
   tierProF2: "Kanal, koltuk ve marka ölçekleme tabloları",

@@ -83,7 +83,7 @@ export default {
   tierFreeF3: "채널·좌석·브랜드 실시간 계산 수식",
   tierProTag: "전체 워크북 ($12)",
   tierProSub: "일회성 구매",
-  tierProBtn: "워크북 구매 · Google",
+  tierProBtn: "워크북 구매",
   tierProDownloadBtn: "전체 워크북 다운로드 (.xlsx)",
   tierProF1: "전체 검증 도구 및 최신 가격 규칙",
   tierProF2: "채널·좌석·브랜드 확장 비교표",

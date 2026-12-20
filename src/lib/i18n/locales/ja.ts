@@ -83,7 +83,7 @@ export default {
   tierFreeF3: "アカウント・席数・ブランドの自動計算式",
   tierProTag: "完全版ワークブック ($12)",
   tierProSub: "買い切り",
-  tierProBtn: "購入する · Google",
+  tierProBtn: "購入する",
   tierProDownloadBtn: "完全版をダウンロード (.xlsx)",
   tierProF1: "全検証ツールと最新の料金ルール",
   tierProF2: "チャンネル・席数・ブランドの拡張比較表",

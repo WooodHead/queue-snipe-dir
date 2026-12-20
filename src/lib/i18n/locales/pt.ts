@@ -83,7 +83,7 @@ export default {
   tierFreeF3: "Fórmulas dinâmicas de canais, assentos e marcas",
   tierProTag: "Planilha completa ($12)",
   tierProSub: "Compra única",
-  tierProBtn: "Comprar planilha · Google",
+  tierProBtn: "Comprar planilha",
   tierProDownloadBtn: "Baixar planilha completa (.xlsx)",
   tierProF1: "Todas as ferramentas verificadas e regras vigentes",
   tierProF2: "Tabelas de escala por canal, assento e marca",

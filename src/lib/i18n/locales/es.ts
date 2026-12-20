@@ -83,7 +83,7 @@ export default {
   tierFreeF3: "Fórmulas dinámicas de canales, puestos y marcas",
   tierProTag: "Libro completo ($12)",
   tierProSub: "Pago único",
-  tierProBtn: "Comprar libro · Google",
+  tierProBtn: "Comprar libro",
   tierProDownloadBtn: "Descargar libro completo (.xlsx)",
   tierProF1: "Todas las herramientas verificadas y reglas vigentes",
   tierProF2: "Tablas de escalado por canal, puesto y marca",
