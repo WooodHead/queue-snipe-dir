@@ -208,7 +208,7 @@ export function createApi() {
     const token = readCookieValue(c.req.raw, SESSION_COOKIE);
     const overview = await loadDirectoryAccountOverview(c.env, token, PRODUCT_ID);
     if (!overview.loggedIn || !overview.accountId) return c.json({ ok: false, error: "Sign in required" }, 401);
-    if (!overview.active) return c.json({ ok: false, error: "Unlock Pro ($19) to save cloud presets" }, 403);
+    if (!overview.active) return c.json({ ok: false, error: "Unlock Pro ($12) to save cloud presets" }, 403);
     const parsed = presetSchema.safeParse(await c.req.json().catch(() => null));
     if (!parsed.success) return c.json({ ok: false, error: "Invalid preset" }, 400);
     const id = `pre_${crypto.randomUUID().replace(/-/g, "").slice(0, 12)}`;
@@ -240,7 +240,7 @@ export function createApi() {
     const token = readCookieValue(c.req.raw, SESSION_COOKIE);
     const overview = await loadDirectoryAccountOverview(c.env, token, PRODUCT_ID);
     if (!overview.loggedIn) return c.json({ ok: false, error: "Sign in required" }, 401);
-    if (!overview.active) return c.json({ ok: false, error: "Unlock Pro ($19) to download" }, 403);
+    if (!overview.active) return c.json({ ok: false, error: "Unlock Pro ($12) to download" }, 403);
     const bytes = buildSocialWorkbook({
       sampleOnly: false,
       channels: Number(c.req.query("ch") ?? 10),

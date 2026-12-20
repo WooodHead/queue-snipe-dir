@@ -138,7 +138,7 @@ export function PricingPage({ locale }: { locale: SiteLocale }) {
         </div>
         <div className="qs-tier qs-tier-pro">
           <span className="qs-tier-tag">{t.tierProTag}</span>
-          <div className="qs-tier-price qs-mono">$19</div>
+          <div className="qs-tier-price qs-mono">$12</div>
           <span className="qs-muted">{t.tierProSub}</span>
           <ul><li>{t.tierProF1}</li><li>{t.tierProF2}</li><li>{t.tierProF3}</li><li>{t.tierProF4}</li></ul>
           {account.active ? (
@@ -149,7 +149,7 @@ export function PricingPage({ locale }: { locale: SiteLocale }) {
         </div>
         <div className="qs-tier">
           <span className="qs-tier-tag">{t.tierVendorTag}</span>
-          <div className="qs-tier-price qs-mono">$34</div>
+          <div className="qs-tier-price qs-mono">$29</div>
           <span className="qs-muted">{t.tierVendorSub}</span>
           <ul><li>{t.tierVendorF1}</li><li>{t.tierVendorF2}</li><li>{t.tierVendorF3}</li></ul>
           <Link to="/$" params={{ _splat: "submit" }} className="qs-btn-outline">{t.tierVendorBtn}</Link>
@@ -305,7 +305,7 @@ export function PolicyPage({ locale, kind }: { locale: SiteLocale; kind: "privac
       ? "QueueSnipe stores account sessions only when you choose to sign in with Google via Windseed. Anonymous product telemetry excludes personal emails, cross-site cookies, and full query strings."
       : kind === "terms"
         ? "All social media scheduler pricing estimates shown on QueueSnipe are for internal software budgeting only. They do not constitute legal advice or binding vendor quotes. Written vendor quotes always govern."
-        : "One-time workbook purchases ($19) and vendor priority review fees ($34) are processed by Dodo Payments. If a digital file is corrupted or inaccessible and support cannot fix it within 7 days, contact support for a full refund.";
+        : "One-time workbook purchases ($12) and vendor priority review fees ($29) are processed by Dodo Payments. If a digital file is corrupted or inaccessible and support cannot fix it within 7 days, contact support for a full refund.";
   return (
     <main className="qs-wrap" style={{ maxWidth: 760 }}>
       <Link to="/" className="qs-back">← {t.back}</Link>
